@@ -26,7 +26,7 @@ Goblinomics_Connector_Auctionator
 Goblinomics_Connector_CraftSim
 ```
 
-Then restart the game completely. A `/reload` doesn't pick up new addon folders; the client only looks for them at startup. This catches people every single time, me included.
+Then restart the game completely. A `/reload` doesn't pick up new addon folders.
 
 If you only copy `Goblinomics` and forget the rest, the addon loads but has nothing to show. The core is just the frame everything else plugs into.
 
