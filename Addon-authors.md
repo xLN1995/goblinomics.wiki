@@ -126,6 +126,15 @@ API.Price:RegisterSource({
 
 The source shows up in Settings > Prices under "Price sources", with the note from `Status` if you return one.
 
+### Licence
+
+Goblinomics is under the Mozilla Public License 2.0. Your own addon that talks to
+Goblinomics through this API is your code, in your files, and you can release it
+under whatever licence you want. The MPL only applies to the files of Goblinomics
+itself: if you ship a modified copy of one of them, that file stays MPL and its
+source has to be available. Please don't call your addon "Goblinomics" though,
+something like "Goblinomics: Mount Tracker" or "MyAddon for Goblinomics" is fine.
+
 ### Questions
 
 If something here is unclear or you need a hook that doesn't exist, open an issue at https://github.com/xLN-Coding/goblinomics/issues. I'd rather add a proper API function than have addons poking into private tables.
