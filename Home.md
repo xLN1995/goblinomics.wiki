@@ -32,5 +32,3 @@ This is a beta. If something looks wrong, it probably is, and I'd like to hear a
 - [[Addon authors|Addon-authors]]
 - [[Translating]]
 - [[Deutsch]]
-
-The code lives at https://github.com/xLN-Coding/goblinomics.
