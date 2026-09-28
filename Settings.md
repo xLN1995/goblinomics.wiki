@@ -8,7 +8,7 @@ The sections are listed on the left. When you switch off a module, its section d
 - **Language.** Automatic follows your game client. You can also force English, or any other language that has translations. It takes effect after a UI reload.
 - **Window scale**, from 80 % to 150 %.
 - **Sound channel** for all Goblinomics sounds (Master, SFX, Music, Ambience, Dialog). If the level-up sound is too loud, put it on a channel you keep quieter.
-- **Mark speculative items in bags and bank.** On by default.
+- **Mark speculative items in bags and bank.** On by default. Only there with TSM, see below.
 - **Modules.** One switch per module and connector. Switching one off takes effect immediately: it stops tracking and vanishes from the window, the dashboard and the settings. Its data stays, so switching it back on picks up where it left off (minus whatever happened in between).
 - **Setup wizard**: runs the first-time setup again.
 - **Print core events to chat.** A debugging aid. It's noisy. You'll only want this if I ask you for it.
@@ -17,7 +17,7 @@ The sections are listed on the left. When you switch off a module, its section d
 
 - **Preferred market source**, TSM or Auctionator, if you have both. The other one fills in items the first doesn't know.
 - **TSM price sources** for three things: the market value (`DBMarket` by default), the destroy value (`Destroy`), and the sale rate (`DBRegionSaleRate`). Any TSM price source name or custom price string works. Goblinomics checks it with TSM before saving.
-- **Speculative below sale rate**, 5 % by default. Items that sell less often than that are counted as speculative.
+- **Speculative below sale rate**, 5 % by default. Items that sell less often than that are counted as speculative. This needs TSM's sale rate, so without TSM the option is hidden.
 - **Price sources** lists what's connected. If TSM is installed but the desktop app hasn't delivered auction data, you'll see a warning here.
 
 ### Vault

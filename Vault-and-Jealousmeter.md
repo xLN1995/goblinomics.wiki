@@ -24,7 +24,7 @@ Some items have a market price but hardly ever sell. Think of that odd transmog 
 
 So Goblinomics looks at the sale rate. Anything below the threshold (5 % by default, adjustable under Settings > Prices) is marked **speculative**. It still counts towards your wealth, but it's shown separately as "of which speculative", so you can see how much of your fortune is wishful thinking. The Speculative items tab lists each one with where it sits (character and location), how many, and its value. By default speculative items also get a small logo in your bags and bank.
 
-The sale rate comes from TSM (`DBRegionSaleRate` by default). Auctionator doesn't provide one, so with only Auctionator nothing is ever speculative.
+The sale rate comes from TSM (`DBRegionSaleRate` by default). Auctionator doesn't provide one, so without TSM there's nothing to mark. In that case the Speculative tab, the "of which speculative" line and the related settings simply aren't there. Install TSM and they show up.
 
 ### Freshness
 
@@ -38,6 +38,12 @@ Your bags are always up to date. The bank, mail and auctions are only seen while
 Stale data still counts. If you haven't opened your bank on that alt for two weeks, Goblinomics assumes it looks the same as last time. A location that was never recorded counts as nothing, which isn't the same as empty. The Vault tab shows the state of each location per character, and the wealth tooltip shows a "Data freshness" percentage: how much of your item value comes from fresh or aging data. Both time limits can be changed in Settings > Vault.
 
 The warband bank is scanned whenever any of your characters opens a bank, and the Vault tab tells you who saw it last. Warband gold updates as soon as it changes.
+
+### What is that number made of?
+
+A big wealth figure is nice, but at some point you'll want to know where it comes from. In the Vault tab, click a character (or the warband bank) and its items unfold right below it: the most valuable first, each with how many you have, where they are and what they're worth. The first fifty are shown, and a click on the last line brings up the rest. Hover an item and the tooltip tells you how it splits across bags, bank, mail and auctions. Shift-click puts the link in chat, handy for asking your guild whether that stack of ore really is worth that much.
+
+The list follows the same rules as the wealth itself, so it always adds up to the character's items and auctions. Gold isn't in it (it has its own column), and neither is anything bound or equipped.
 
 ### The Jealousmeter
 
