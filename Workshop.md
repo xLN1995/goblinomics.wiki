@@ -48,14 +48,14 @@ Milling, prospecting, crushing and the like are tracked per salvaged item: how m
 
 ### Concentration and cooldowns
 
-This is the page for people with too many alts. Every character with a profession gets a line, the one that needs you first on top. Below it are its professions with the concentration as a bar and when it's full, and its recipe cooldowns (transmutes and friends) with when they're ready. Recipes with charges show how many are back.
+This is the page for people with too many alts. A switch at the top picks **Concentration** or **Cooldowns**, and the dropdown next to it the expansion (the current one unless you choose another, or all of them). Every character with something to show gets a line, the one that needs you first on top. Under Concentration you see each profession with a bar and when it's full; under Cooldowns the recipes with a cooldown (transmutes and friends) and when they're ready. Recipes with charges show how many are back.
 
 The trick is that Goblinomics doesn't have to ask the game every time. It reads a character's concentration once, when you log in or open a profession window, and from then on it just does the maths with the recharge rate. So you can see that your enchanter on the other realm will be full at 21:40 without logging in there.
 
 Two things to know:
 
 - A character needs to have opened each profession window once with Goblinomics installed. Until then the game doesn't tell an addon which concentration belongs to which profession. After that, logging in is enough to refresh the number.
-- Only the current expansion's concentration is shown.
+- Old recipes with cooldowns from earlier expansions are still tracked. They just don't show unless you pick that expansion or "All expansions". The dashboard card and the notices follow the same choice.
 
 If you want to be told, there are three options in Settings > Workshop: a toast while you play, a chat line right after login with everything that's full or ready, and a line in the minimap tooltip. The threshold is 1000 by default; set it lower (say 900) if you'd rather hear about it before anything goes to waste. Characters you don't care about can be switched off there too.
 
