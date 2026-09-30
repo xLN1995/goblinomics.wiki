@@ -59,8 +59,6 @@ Two things to know:
 
 If you want to be told, there are three options in Settings > Workshop: a toast while you play, a chat line right after login with everything that's full or ready, and a line in the minimap tooltip. The threshold is 1000 by default; set it lower (say 900) if you'd rather hear about it before anything goes to waste. Characters you don't care about can be switched off there too.
 
-`/gob professions` prints what Goblinomics found for the character you're on, in case something looks wrong.
-
 ### Retention
 
 Settings > Workshop has three numbers:
