@@ -48,7 +48,7 @@ Milling, prospecting, crushing and the like are tracked per salvaged item: how m
 
 ### Concentration and cooldowns
 
-This is the page for people with too many alts. A switch at the top picks **Concentration** or **Cooldowns**, and the dropdown next to it the expansion (the current one unless you choose another, or all of them). Every character with something to show gets a line, the one that needs you first on top. Under Concentration you see each profession with a bar and when it's full; under Cooldowns the recipes with a cooldown (transmutes and friends) and when they're ready. Recipes with charges show how many are back.
+This is the page for people with too many alts. A switch at the top picks **Concentration** or **Cooldowns**, and the dropdown next to it the expansion (the current one unless you choose another, anything from Classic on, or all of them). Every line says which expansion it belongs to. Every character with something to show gets a line, the one that needs you first on top. Under Concentration you see each profession with a bar and when it's full; under Cooldowns the recipes with a cooldown (transmutes and friends) and when they're ready. Recipes with charges show how many are back.
 
 The trick is that Goblinomics doesn't have to ask the game every time. It reads a character's concentration once, when you log in or open a profession window, and from then on it just does the maths with the recharge rate. So you can see that your enchanter on the other realm will be full at 21:40 without logging in there.
 
