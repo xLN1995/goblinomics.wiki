@@ -1,6 +1,6 @@
 Found something broken? Please tell me. It's a beta, and bugs I don't know about don't get fixed.
 
-Open an issue at https://github.com/xLN-Coding/goblinomics/issues. You'll need a (free) GitHub account.
+Open an issue at https://github.com/xLN1995/goblinomics/issues. You'll need a (free) GitHub account.
 
 ### What helps
 

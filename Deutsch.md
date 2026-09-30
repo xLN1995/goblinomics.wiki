@@ -30,6 +30,6 @@ Außerdem: den alten Verlauf aus TSM Accounting oder Journalator übernehmen ([[
 
 ### Fehler gefunden?
 
-Melde ihn gern unter https://github.com/xLN-Coding/goblinomics/issues, auch auf Deutsch. Am meisten hilft mir die Lua-Fehlermeldung (BugSack macht das einfach) und die Ausgabe von `/gob status`. Wie du einen guten Bericht schreibst, steht unter [[Reporting bugs|Reporting-bugs]].
+Melde ihn gern unter https://github.com/xLN1995/goblinomics/issues, auch auf Deutsch. Am meisten hilft mir die Lua-Fehlermeldung (BugSack macht das einfach) und die Ausgabe von `/gob status`. Wie du einen guten Bericht schreibst, steht unter [[Reporting bugs|Reporting-bugs]].
 
 Dir ist in der deutschen Übersetzung etwas Holpriges aufgefallen? Auch das gerne als Issue. Siehe [[Translating]].

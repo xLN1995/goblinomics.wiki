@@ -17,7 +17,7 @@ L["Where the gold came from and where it went"] = "..."
 
 and send a pull request. `Locales/deDE.lua` shows what a finished file looks like. The complete list of texts is easiest to get by running `tools/locale-export.sh`, which writes every phrase into `release/locale/enUS.lua`. You can also just search the code for `L["`.
 
-Not a GitHub person? Open an issue at https://github.com/xLN-Coding/goblinomics/issues, paste your translations as `English = your language`, one per line, and I'll put them in. Twenty phrases are already a real help.
+Not a GitHub person? Open an issue at https://github.com/xLN1995/goblinomics/issues, paste your translations as `English = your language`, one per line, and I'll put them in. Twenty phrases are already a real help.
 
 A few tips:
 
@@ -30,4 +30,4 @@ Once a language has at least one translation, it shows up in Settings > General 
 
 ### German
 
-The German texts live in the repository, in `Locales/deDE.lua`. If you find a mistake or a clumsy phrase, open an issue at https://github.com/xLN-Coding/goblinomics/issues or send a pull request against that file.
+The German texts live in the repository, in `Locales/deDE.lua`. If you find a mistake or a clumsy phrase, open an issue at https://github.com/xLN1995/goblinomics/issues or send a pull request against that file.

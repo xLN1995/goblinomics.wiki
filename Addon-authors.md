@@ -137,4 +137,4 @@ something like "Goblinomics: Mount Tracker" or "MyAddon for Goblinomics" is fine
 
 ### Questions
 
-If something here is unclear or you need a hook that doesn't exist, open an issue at https://github.com/xLN-Coding/goblinomics/issues. I'd rather add a proper API function than have addons poking into private tables.
+If something here is unclear or you need a hook that doesn't exist, open an issue at https://github.com/xLN1995/goblinomics/issues. I'd rather add a proper API function than have addons poking into private tables.
