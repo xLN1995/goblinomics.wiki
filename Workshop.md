@@ -4,7 +4,7 @@ Most crafting calculators tell you what a craft *would* cost if you bought every
 
 The tabs at the top split things up: **Overview** has the big numbers (profit in the chosen period, profit per day, your best recipes, concentration value), **Recipes** is a table of everything you crafted, **Crafting orders** and **Salvage** are what they say, and **Concentration & cooldowns** is covered below. Period, profession and character filters sit right under the tabs and apply to whatever you're looking at.
 
-In the recipe table you can sort by any column (click the header again to flip it) and search by name. The "+" in front of a recipe shows its quality tiers, and clicking a recipe opens its details: what each craft cost per reagent and a history of crafts and sales.
+In the recipe table you can sort by any column (click the header again to flip it) and search by name. The "+" in front of a recipe shows its quality tiers, and clicking a recipe opens its details: what each craft cost per reagent and a history of crafts and sales. Crafting orders and salvaged items work the same way: click one and you get the full picture, for an order its commission, rewards and the reagents it used, for salvage the yields and what became of them.
 
 ### What a craft remembers
 
@@ -56,6 +56,8 @@ Two things to know:
 
 - A character needs to have opened each profession window once with Goblinomics installed. Until then the game doesn't tell an addon which concentration belongs to which profession. After that, logging in is enough to refresh the number.
 - Old recipes with cooldowns from earlier expansions are still tracked. They just don't show unless you pick that expansion or "All expansions". The dashboard card and the notices follow the same choice.
+
+Hover a line for the details: the exact time it's full or ready, how many points it gets back per hour and what the concentration you have right now is worth in gold, going by what your concentrated crafts earned.
 
 If you want to be told, there are three options in Settings > Workshop: a toast while you play, a chat line right after login with everything that's full or ready, and a line in the minimap tooltip. The threshold is 1000 by default; set it lower (say 900) if you'd rather hear about it before anything goes to waste. Characters you don't care about can be switched off there too.
 
