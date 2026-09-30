@@ -1,5 +1,11 @@
 Most crafting calculators tell you what a craft *would* cost if you bought every reagent right now. That's useful before you craft. Workshop answers the question afterwards: what did this craft actually cost me, and what did I make when it sold?
 
+### Finding your way around
+
+The tabs at the top split things up: **Overview** has the big numbers (profit in the chosen period, profit per day, your best recipes, concentration value), **Recipes** is a table of everything you crafted, **Crafting orders** and **Salvage** are what they say, and **Concentration & cooldowns** is covered below. Period, profession and character filters sit right under the tabs and apply to whatever you're looking at.
+
+In the recipe table you can sort by any column (click the header again to flip it) and search by name. The "+" in front of a recipe shows its quality tiers, and clicking a recipe opens its details: what each craft cost per reagent and a history of crafts and sales.
+
 ### What a craft remembers
 
 Every time you craft, Workshop writes down the recipe, the quality you got, how many items came out, and each reagent that went in, with its cost at that moment. The cost of a reagent is worked out like this:
@@ -39,6 +45,21 @@ If an order shows an own cost that shouldn't be there (you used reagents that we
 ### Salvage
 
 Milling, prospecting, crushing and the like are tracked per salvaged item: how many operations, what went in, what it cost. The profit is counted on a cash basis. What the yield brought in (sold on the AH, or used in your own crafts at its cost share) minus everything it cost. That means a fresh batch of milling shows a loss until you actually sell or use the pigments. The value of the unsold yield at market price is shown next to it so you don't panic.
+
+### Concentration and cooldowns
+
+This is the page for people with too many alts. Every character with a profession gets a line, the one that needs you first on top. Below it are its professions with the concentration as a bar and when it's full, and its recipe cooldowns (transmutes and friends) with when they're ready. Recipes with charges show how many are back.
+
+The trick is that Goblinomics doesn't have to ask the game every time. It reads a character's concentration once, when you log in or open a profession window, and from then on it just does the maths with the recharge rate. So you can see that your enchanter on the other realm will be full at 21:40 without logging in there.
+
+Two things to know:
+
+- A character needs to have opened each profession window once with Goblinomics installed. Until then the game doesn't tell an addon which concentration belongs to which profession. After that, logging in is enough to refresh the number.
+- Only the current expansion's concentration is shown.
+
+If you want to be told, there are three options in Settings > Workshop: a toast while you play, a chat line right after login with everything that's full or ready, and a line in the minimap tooltip. The threshold is 1000 by default; set it lower (say 900) if you'd rather hear about it before anything goes to waste. Characters you don't care about can be switched off there too.
+
+`/gob professions` prints what Goblinomics found for the character you're on, in case something looks wrong.
 
 ### Retention
 

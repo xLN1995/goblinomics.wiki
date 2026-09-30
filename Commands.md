@@ -18,6 +18,7 @@ Everything goes through `/gob`. `/goblinomics` does the same if you have another
 | `/gob farm stop` | Stops the session and shows the summary |
 | `/gob farm hud` | Shows or hides the session HUD |
 | `/gob farm instances` | Diagnostic output for the instance list of dungeon and raid farms |
+| `/gob professions` | Prints the concentration and cooldowns Goblinomics found for this character |
 | `/gob debug [on\|off]` | Prints core events (money, loot, items) to chat; without an argument it toggles |
 
 The `jealous` and `farm` commands belong to the Vault and Gatherer modules, so they're gone when those modules are switched off.

@@ -53,3 +53,7 @@ Yes, in Settings > General > Modules. A switched-off module stops tracking and d
 ### My old characters are missing.
 
 Goblinomics only knows characters you've logged into since installing it. Log into each one once. For a second WoW account, see [[Linking accounts|Linking-accounts]].
+
+### The Workshop says "open a profession window once". Why?
+
+The game only tells an addon which concentration belongs to which profession while that profession's window is open. Open each profession once on each character and Goblinomics remembers it. From then on logging in is enough, and in between the value is worked out from the recharge rate.

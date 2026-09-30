@@ -42,6 +42,9 @@ The sections are listed on the left. When you switch off a module, its section d
 ### Workshop
 
 - **Keep craft details (days)**, **Open stock for (days)**, **Concentration value over (days)**. 90, 90 and 30 by default. See [[Workshop]].
+- **Notify at concentration**, 1000 by default. A notice comes when a character reaches it.
+- **Toast while playing**, **Chat line at login**, **Line in the minimap tooltip**, all on by default.
+- **Characters**: switch one off and it's left out of concentration and cooldowns.
 
 ### Import and Account link
 
