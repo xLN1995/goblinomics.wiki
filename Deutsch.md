@@ -17,7 +17,7 @@ Beim ersten Login fragt dich ein kleines Fenster nach der Preisquelle und den Mo
 - **Vault** zählt Gold, Auktionen und verkaufbare Items aller Charaktere und der Kriegsmeuten-Bank zu einer Zahl zusammen, der Wealth. Gebundene Items und angelegte Ausrüstung zählen nicht. Items, die sich kaum verkaufen, werden als „spekulativ“ getrennt ausgewiesen. Dazu gibt es das Jealousmeter und Gold-Ziele. → [[Vault and Jealousmeter|Vault-and-Jealousmeter]]
 - **Ledger** bucht jede Goldbewegung in eine Kategorie: Auktionshaus, Händler, Reparatur, Quest, Beute, Handwerk, Post oder Sonstiges. Gold, das du an deine eigenen Twinks schickst, zählt nicht als Einnahme. → [[Ledger]]
 - **Gatherer** misst Farm-Sessions mit HUD und Gold pro Stunde und meldet wertvolle Beute. → [[Gatherer]]
-- **Workshop** weiß, was deine Reagenzien wirklich gekostet haben, rechnet Einfallsreichtum und Konzentration mit ein und zeigt den Profit pro Rezept. → [[Workshop]]
+- **Workshop** weiß, was deine Reagenzien wirklich gekostet haben, rechnet Einfallsreichtum und Konzentration mit ein und zeigt den Profit pro Rezept. Auf der Markt-Liste behältst du die Preise deiner eigenen Produkte im Blick. → [[Workshop]]
 - **Dashboard** und **Insights** zeigen alles im Verlauf, mit Geldfluss und Tages- und Wochenreports. → [[Dashboard and Insights|Dashboard-and-Insights]]
 
 Außerdem: den alten Verlauf aus TSM Accounting oder Journalator übernehmen ([[Importing history|Importing-history]]) und mehrere WoW-Accounts zusammenrechnen ([[Linking accounts|Linking-accounts]]).

@@ -6,7 +6,7 @@ Goblinomics is a gold addon for World of Warcraft Retail (12.1 and newer). I wro
 
 It doesn't scan the auction house itself. Prices come from TradeSkillMaster or Auctionator, everything stays in your SavedVariables, and nothing is sent anywhere. There's also a goblin who gets more jealous the richer you become. Gallywix takes that personally.
 
-This is a beta. If something looks wrong, it probably is, and I'd like to hear about it ([[Reporting bugs|Reporting-bugs]]).
+If something looks wrong, I'd like to hear about it ([[Reporting bugs|Reporting-bugs]]).
 
 ### Start here
 

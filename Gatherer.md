@@ -10,7 +10,7 @@ There's no Mythic+ category, on purpose. Keys hand out their loot at the end and
 
 ### What a session counts
 
-- **Items** you loot. Not items that arrive through the mailbox, a merchant, the auction house, a trade, the bank or crafting.
+- **Items** you loot. Not items that arrive through the mailbox, a merchant, the auction house, a trade, the bank, crafting or disenchanting.
 - **Raw gold** you loot from mobs and chests. Quest rewards and vendor sales don't count as farmed gold.
 - **Repair costs**, prorated. Goblinomics tracks how much durability you lose during the session and multiplies it by your repair rate. It learns that rate the first time you visit a merchant with damaged gear, so until then repairs show as unknown.
 - **Realized**: how much your gold actually changed during the session, for comparison.

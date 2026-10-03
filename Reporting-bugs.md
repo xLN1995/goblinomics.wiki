@@ -1,4 +1,4 @@
-Found something broken? Please tell me. It's a beta, and bugs I don't know about don't get fixed.
+Found something broken? Please tell me. Bugs I don't know about don't get fixed.
 
 Open an issue at https://github.com/xLN1995/goblinomics/issues. You'll need a (free) GitHub account.
 

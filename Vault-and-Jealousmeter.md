@@ -22,7 +22,7 @@ There's no auction house cut taken off. The number is what your things are worth
 
 Some items have a market price but hardly ever sell. Think of that odd transmog piece somebody listed at 80k and nobody bought in months. Counting those at full price makes your wealth look better than it is.
 
-So Goblinomics looks at the sale rate. Anything below the threshold (5 % by default, adjustable under Settings > Prices) is marked **speculative**. It still counts towards your wealth, but it's shown separately as "of which speculative", so you can see how much of your fortune is wishful thinking. The Speculative items tab lists each one with where it sits (character and location), how many, and its value. By default speculative items also get a small logo in your bags and bank.
+So Goblinomics looks at the sale rate. Anything below the threshold (5 % by default, adjustable under Settings > Prices) and worth at least 1000 gold per item (also adjustable) is marked **speculative**. The gold limit keeps cheap stuff that nobody buys out of the list; that kind of thing simply counts at its market price. It still counts towards your wealth, but it's shown separately as "of which speculative", so you can see how much of your fortune is wishful thinking. The Speculative items tab lists each one with where it sits (character and location), how many, and its value. By default speculative items also get a small logo in your bags and bank.
 
 The sale rate comes from TSM (`DBRegionSaleRate` by default). Auctionator doesn't provide one, so without TSM there's nothing to mark. In that case the Speculative tab, the "of which speculative" line and the related settings simply aren't there. Install TSM and they show up.
 

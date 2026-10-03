@@ -24,7 +24,7 @@ Usually one of these:
 
 ### What does "speculative" mean?
 
-Items with a market price that hardly ever sell. The sale rate comes from TSM, and anything under 5 % (you can change that) gets the label. Speculative items are still part of your wealth, but they're shown separately so you know how much of it is optimism. In a Gatherer session they're left out of the gold per hour. With only Auctionator installed nothing is speculative, since Auctionator has no sale rate. More on the [[Vault and Jealousmeter|Vault-and-Jealousmeter]] page.
+Items with a market price that hardly ever sell. The sale rate comes from TSM, and anything under 5 % that's worth at least 1000 gold per item (you can change both) gets the label. Speculative items are still part of your wealth, but they're shown separately so you know how much of it is optimism. In a Gatherer session they're left out of the gold per hour. With only Auctionator installed nothing is speculative, since Auctionator has no sale rate. More on the [[Vault and Jealousmeter|Vault-and-Jealousmeter]] page.
 
 ### I sold something on the AH. Why isn't it in the Ledger?
 

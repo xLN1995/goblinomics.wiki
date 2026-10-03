@@ -2,7 +2,7 @@ Most crafting calculators tell you what a craft *would* cost if you bought every
 
 ### Finding your way around
 
-The tabs at the top split things up: **Overview** has the big numbers (profit in the chosen period, profit per day, your best recipes, concentration value), **Recipes** is a table of everything you crafted, **Crafting orders** and **Salvage** are what they say, and **Concentration & cooldowns** is covered below. Period, profession and character filters sit right under the tabs and apply to whatever you're looking at.
+The tabs at the top split things up: **Overview** has the big numbers (profit in the chosen period, profit per day, your best recipes, concentration value), **Recipes** is a table of everything you crafted, **Crafting orders** and **Salvage** are what they say, **Concentration & cooldowns** and **Market** are covered below. Period, profession and character filters sit right under the tabs and apply to whatever you're looking at.
 
 In the recipe table you can sort by any column (click the header again to flip it) and search by name. The "+" in front of a recipe shows its quality tiers, and clicking a recipe opens its details: what each craft cost per reagent and a history of crafts and sales. Crafting orders and salvaged items work the same way: click one and you get the full picture, for an order its commission, rewards and the reagents it used, for salvage the yields and what became of them.
 
@@ -60,6 +60,21 @@ Two things to know:
 Hover a line for the details: the exact time it's full or ready, how many points it gets back per hour and what the concentration you have right now is worth in gold, going by what your concentrated crafts earned.
 
 If you want to be told, there are three options in Settings > Workshop: a toast while you play, a chat line right after login with everything that's full or ready, and a line in the minimap tooltip. The threshold is 1000 by default; set it lower (say 900) if you'd rather hear about it before anything goes to waste. Characters you don't care about can be switched off there too.
+
+### Market
+
+The Market tab is a board for the things you make or farm and want to keep an eye on. It doesn't scan the auction house, and it doesn't fill itself. You decide what goes on it, so the list stays short.
+
+There are two ways to add an item. In the profession window there's a small **+ Market** button next to "Track recipe"; it puts the recipe's product on the board, every quality tier of it. Click it again (it says **- Market** by then) to take it off. Or use **Add item** on the Market tab and shift-click an item into the field, or type its item ID.
+
+For every item you get:
+
+- **Source**: whether you crafted or farmed it in the last 30 days.
+- **Stock** across all your characters, and the current **market price**.
+- **Trend**: how today's price compares with the last 14 days, with a small chart. With TSM this works right away (its latest scan against its 14-day value). Without TSM, Goblinomics keeps the price of every item on the board once a day and compares against that, so give it a few days.
+- **Your sale rate** and **average sale price** from the last 30 days of your own auctions. That needs the [[Ledger]].
+
+A warning sign shows up when an item you have in stock drops 15 % or more below its 14-day price. You also get a toast (once per item and day) and a chat line after login. The threshold, the toast and the chat line can be changed in Settings > Workshop. Click a row for the details: a bigger price chart over 60 days, the TSM values, your auction numbers and a button to take the item off the board.
 
 ### Retention
 

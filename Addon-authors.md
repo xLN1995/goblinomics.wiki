@@ -55,14 +55,14 @@ Module APIs only exist while that module is loaded, so check before calling.
 
 | API | Functions |
 | --- | --- |
-| `API.Vault` | `Current()`, `History()`, `Snapshot(label)`, `SetRemote(snap)`, `RemoveRemote(id)`, `Remotes()` |
-| `API.Ledger` | `Query(filter)`, `Aggregates(fromKey)`, `Import(batch, dryRun)`, `RemoveImport(source)` |
+| `API.Vault` | `Current()`, `History()`, `Snapshot(label)`, `SetRemote(snap)`, `RemoveRemote(id)`, `Remotes()`, `ItemCount(itemKey)` |
+| `API.Ledger` | `Query(filter)`, `Aggregates(fromKey)`, `Import(batch, dryRun)`, `RemoveImport(source)`, `AuctionStats(itemKey, days)` |
 | `API.Workshop` | `Breakdown(filter)`, `Daily(days, filter)` |
 | `API.Gatherer` | `Summaries(from)` |
 
-Call these with a colon: `API.Ledger:Query({ from = t, category = "AH" })`. The same goes for `API.Price` and `API.Value`. `API.Ledger:Query` takes `from` (epoch seconds), `char`, `category`, `tag` and `search`, and returns bookings newest first. `API.Vault:History()` is keyed by `"YYYY-MM-DD"` with `wealth`, `speculative`, `gold`, `chars` and `warband` per day.
+Call these with a colon: `API.Ledger:Query({ from = t, category = "AH" })`. The same goes for `API.Price` and `API.Value`. `API.Ledger:Query` takes `from` (epoch seconds), `char`, `category`, `tag` and `search`, and returns bookings newest first. `API.Vault:History()` is keyed by `"YYYY-MM-DD"` with `wealth`, `speculative`, `gold`, `chars` and `warband` per day. `API.Vault:ItemCount(itemKey)` is how many of an item you own across all characters, bank and warband bank, bound copies left out. `API.Ledger:AuctionStats(itemKey, days)` sums up your own auctions of an item (`posted`, `sold`, `expired`, `cancelled`, `revenue`, `depositLost`, `saleRate`, `averagePrice`, `lastSale`), or returns `nil` if there are none; leave out `days` for all time.
 
-A few helpers are useful on their own. `API.KnownCharacters()` lists every character of the account Goblinomics has seen. `API.Money.Format(copper)` formats copper the way Goblinomics does. `API.ItemKey.FromLink(link)` turns an item link into the key Goblinomics uses everywhere. Keys follow TSM's item string convention (`i:2589`, bonus IDs sorted after that, `p:` for caged pets), so you can pass them straight to `TSM_API`. `API.Price:Get(itemKey, role)` returns a price, `API.Price:HasRole(role)` tells you whether any source provides a role at all (only TSM has `saleRate`), and `API.Value:Evaluate(itemKey, { bound = false, quantity = 1 })` returns the valuation the Vault uses (`unit`, `total`, `tier`, `rule`).
+A few helpers are useful on their own. `API.KnownCharacters()` lists every character of the account Goblinomics has seen. `API.Money.Format(copper)` formats copper the way Goblinomics does. `API.ItemKey.FromLink(link)` turns an item link into the key Goblinomics uses everywhere. Keys follow TSM's item string convention (`i:2589`, bonus IDs sorted after that, `p:` for caged pets), so you can pass them straight to `TSM_API`. `API.Price:Get(itemKey, role)` returns a price, `API.Price:HasRole(role)` tells you whether any source provides a role at all (only TSM has `saleRate`), `API.Price:Query(itemKey, name)` asks a source for a named price such as TSM's `DBRecent` (nil if no source knows the name), and `API.Value:Evaluate(itemKey, { bound = false, quantity = 1 })` returns the valuation the Vault uses (`unit`, `total`, `tier`, `rule`).
 
 ### A small example
 

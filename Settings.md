@@ -18,6 +18,7 @@ The sections are listed on the left. When you switch off a module, its section d
 - **Preferred market source**, TSM or Auctionator, if you have both. The other one fills in items the first doesn't know.
 - **TSM price sources** for three things: the market value (`DBMarket` by default), the destroy value (`Destroy`), and the sale rate (`DBRegionSaleRate`). Any TSM price source name or custom price string works. Goblinomics checks it with TSM before saving.
 - **Speculative below sale rate**, 5 % by default. Items that sell less often than that are counted as speculative. This needs TSM's sale rate, so without TSM the option is hidden.
+- **Speculative from (gold per item)**, 1000 by default. Cheaper items are never speculative, no matter how rarely they sell, so the list doesn't fill up with junk. Also hidden without TSM.
 - **Price sources** lists what's connected. If TSM is installed but the desktop app hasn't delivered auction data, you'll see a warning here.
 
 ### Vault
@@ -45,6 +46,7 @@ The sections are listed on the left. When you switch off a module, its section d
 - **Notify at concentration**, 1000 by default. A notice comes when a character reaches it.
 - **Toast while playing**, **Chat line at login**, **Line in the minimap tooltip**, all on by default.
 - **Characters**: switch one off and it's left out of concentration and cooldowns.
+- **Market**: **Warn at a price drop of (%)**, 15 by default, plus **Toast on a price drop** and **Price drops in chat at login**, both on. See [[Workshop]].
 
 ### Import and Account link
 
